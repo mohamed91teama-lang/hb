@@ -50,6 +50,6 @@ dependencies {
     // OpenCV for Android (Maven Central)
     implementation("org.opencv:opencv:4.9.0")
 
-    // USB OTG UVC Camera support (AndroidUSBCamera)
-    implementation("com.github.jiangdongguo.AndroidUSBCamera:libausbc:3.3.3")
+   // USB OTG UVC Camera support (UVCAndroid from Maven Central)
+    implementation("com.herohan:UVCAndroid:1.0.13")
 }
